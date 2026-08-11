@@ -1,0 +1,18 @@
+{
+  "name": "pulse-ai",
+  "owner": {
+    "name": "Times Internet — Analytics",
+    "email": "anil.meena@timesinternet.in"
+  },
+  "metadata": {
+    "description": "Pulse - Slike AI — conversational analytics tools for Claude Code. https://pulse.sli.ke/",
+    "version": "0.3.0"
+  },
+  "plugins": [
+    {
+      "name": "pulse-ai",
+      "source": "./plugin",
+      "description": "Query Slike player, realtime, YouTube, Google Ad Manager, and content-catalog analytics from Claude — views, ad funnels, watch time, revenue, fill rate, eCPM. OAuth login via accounts.sli.ke."
+    }
+  ]
+}

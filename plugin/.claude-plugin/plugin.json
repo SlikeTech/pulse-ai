@@ -1,0 +1,13 @@
+{
+  "name": "pulse-ai",
+  "description": "Pulse - Slike AI — conversational analytics in Claude. Ask in plain language for Slike video views and ad funnels, realtime traffic, YouTube watch time and revenue, Google Ad Manager impressions, fill rate and eCPM, or your published-video catalog — broken down by channel, platform, country, and time. Read-only. Sign in with your accounts.sli.ke account.",
+  "version": "0.3.0",
+  "homepage": "https://pulse.sli.ke/",
+  "repository": "https://github.com/SlikeTech/pulse-ai",
+  "author": {
+    "name": "Times Internet — Analytics",
+    "email": "anil.meena@timesinternet.in"
+  },
+  "keywords": ["pulse", "pulse-ai", "analytics", "video", "slike", "youtube", "gam", "ads", "revenue", "realtime", "metrics", "reporting"],
+  "mcpServers": "./.mcp.json"
+}

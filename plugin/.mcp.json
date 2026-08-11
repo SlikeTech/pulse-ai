@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "Pulse - Slike AI": {
+      "type": "http",
+      "url": "https://mcp.sli.ke/mcp"
+    }
+  }
+}
