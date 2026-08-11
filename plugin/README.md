@@ -25,7 +25,17 @@ Manager, "what's happening now" goes to Realtime, "how many videos did we
 publish" goes to the content catalog, and everything else goes to the Slike
 player dataset.
 
-## Install
+## Which one do I need?
+
+| Where you work | How you connect |
+|----------------|-----------------|
+| **Claude on web or desktop** | Nothing to install — Pulse is available as a **connector**. On Team and Enterprise plans your admin enables it once and it appears under Settings → Connectors for everyone. |
+| **Claude Code** (CLI or IDE) | Install this plugin. Claude Code doesn't read claude.ai connectors, so it needs its own connection. |
+
+Both talk to the same server, honour the same sign-in, and return the same
+numbers — pick whichever matches where you're working.
+
+## Install (Claude Code)
 
 ```
 /plugin marketplace add https://github.com/SlikeTech/pulse-ai.git

@@ -7,7 +7,16 @@ It contains only the plugin manifest — no application code. Installing it poin
 Claude at the hosted Pulse MCP server and signs you in with your existing
 `accounts.sli.ke` account.
 
-## Install
+## Already using Claude on web or desktop?
+
+You don't need this. Pulse is available there as a **connector** — on Team and
+Enterprise plans your admin enables it once and it shows up under
+Settings → Connectors for everyone, with no install step.
+
+This plugin is for **Claude Code**, which doesn't read claude.ai connectors and
+so needs its own connection.
+
+## Install (Claude Code)
 
 ```
 /plugin marketplace add https://github.com/SlikeTech/pulse-ai.git
